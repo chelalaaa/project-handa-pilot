@@ -1,0 +1,22 @@
+PROJECT HANDA - FREE ONLINE PILOT
+================================
+
+No Regional Office server is needed.
+Your SDO users will use the browser; they do not install Python.
+
+Create three FREE accounts (if not already registered):
+1. Neon:   https://neon.com/                 (database)
+2. GitHub: https://github.com/                (private code repository)
+3. Render: https://dashboard.render.com/     (web hosting)
+
+See README.md for the detailed instructions. Upload the code files, NOT any
+existing local data folder. Enter the database connection string and temporary
+administrator passphrase privately on Render. No sample school records
+or administrator accounts are preloaded.
+
+After deployment, Render shows the actual HTTPS website link. Share that
+link with authorized test users only. The pilot starts blank.
+
+Free hosting sleeps when unused and has quotas. Use fictitious data only.
+DepEd ICT/privacy approval is required before collecting official school data.
+The cloud deployment and PostgreSQL connection are not yet live-tested.

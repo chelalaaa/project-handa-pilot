@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+data/
+*.sqlite3
+*.sqlite3-*
+__pycache__/
+*.pyc
+.venv/
+
+data/
+*.sqlite*
+.env
+.env.*
+__pycache__/
+*.pyc

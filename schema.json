@@ -1,0 +1,2624 @@
+[
+  {
+    "id": "P",
+    "title": "School Profile",
+    "short": "School Profile",
+    "fields": [
+      {
+        "id": "sdo",
+        "label": "Schools Division",
+        "type": "select",
+        "options": [
+          "Alaminos City",
+          "Batac City",
+          "Candon City",
+          "Dagupan City",
+          "Ilocos Norte",
+          "Ilocos Sur",
+          "La Union",
+          "Laoag City",
+          "Pangasinan I",
+          "Pangasinan II",
+          "San Carlos City",
+          "San Fernando City",
+          "Urdaneta City",
+          "Vigan City"
+        ]
+      },
+      {
+        "id": "district",
+        "label": "District",
+        "type": "text"
+      },
+      {
+        "id": "municipality",
+        "label": "Municipality / City",
+        "type": "text"
+      },
+      {
+        "id": "school",
+        "label": "School Name",
+        "type": "text"
+      },
+      {
+        "id": "school_id",
+        "label": "School ID",
+        "type": "text"
+      },
+      {
+        "id": "head",
+        "label": "School Head",
+        "type": "text"
+      },
+      {
+        "id": "date",
+        "label": "Date Accomplished",
+        "type": "date"
+      },
+      {
+        "id": "contact",
+        "label": "Contact Number",
+        "type": "text"
+      },
+      {
+        "id": "email",
+        "label": "Email",
+        "type": "email"
+      },
+      {
+        "id": "year",
+        "label": "School Year (e.g. 2026–2027)",
+        "type": "text"
+      },
+      {
+        "id": "period",
+        "label": "Reporting Period",
+        "type": "select",
+        "options": [
+          "BoSY",
+          "MoSY",
+          "EoSY"
+        ]
+      },
+      {
+        "id": "school_type",
+        "label": "School Type",
+        "type": "select",
+        "options": [
+          "Primary School Only",
+          "Complete Elementary",
+          "Junior High School",
+          "Integrated School (Elementary - Junior High School)",
+          "Integrated School (Elementary - Senior High School)",
+          "Multigrade/Combination",
+          "Senior High School (Stand Alone)",
+          "Community Learning Center",
+          "Others"
+        ]
+      },
+      {
+        "id": "classification",
+        "label": "School Classification",
+        "type": "multi",
+        "options": [
+          "Urban",
+          "Rural",
+          "Coastal",
+          "Island",
+          "Indigenous Peoples (IP) Community",
+          "Geographically Isolated and Disadvantaged Area (GIDA)"
+        ]
+      },
+      {
+        "id": "enrolment",
+        "label": "Total Enrolment",
+        "type": "number"
+      },
+      {
+        "id": "male",
+        "label": "Male Enrolment",
+        "type": "number"
+      },
+      {
+        "id": "female",
+        "label": "Female Enrolment",
+        "type": "number"
+      },
+      {
+        "id": "teachers",
+        "label": "Total Teachers",
+        "type": "number"
+      },
+      {
+        "id": "nonteaching",
+        "label": "Total Non-Teaching Personnel",
+        "type": "number"
+      },
+      {
+        "id": "buildings",
+        "label": "Number of School Buildings",
+        "type": "number"
+      },
+      {
+        "id": "classrooms",
+        "label": "Number of Classrooms",
+        "type": "number"
+      },
+      {
+        "id": "pwd",
+        "label": "Number of Learners with Disabilities",
+        "type": "number"
+      }
+    ]
+  },
+  {
+    "id": "A",
+    "title": "A. SCHOOL INFRASTRUCTURE AND FACILITIES",
+    "short": "Infrastructure & Facilities",
+    "fields": [
+      {
+        "id": "43",
+        "label": "How many instructional classrooms are currently available in the school?",
+        "type": "number"
+      },
+      {
+        "id": "44",
+        "label": "How many instructional classrooms are currently being utilized for teaching and learning?",
+        "type": "number"
+      },
+      {
+        "id": "45",
+        "label": "Does the school have sufficient classrooms to accommodate all enrolled learners?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "48",
+        "label": "If No, estimated classroom shortage (classrooms)",
+        "type": "number"
+      },
+      {
+        "id": "49",
+        "label": "How many Learning Continuity Spaces (LCS) are currently available for instructional use?",
+        "type": "number"
+      },
+      {
+        "id": "50",
+        "label": "Are all classrooms safe and suitable for teaching and learning?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "54",
+        "label": "If Partially or No, briefly describe the concern(s).",
+        "type": "textarea"
+      },
+      {
+        "id": "56",
+        "label": "What is the general condition of the school's classrooms?",
+        "type": "select",
+        "options": [
+          "Good Condition",
+          "Needs Minor Repair",
+          "Needs Major Repair",
+          "Condemnable",
+          "Condemned"
+        ]
+      },
+      {
+        "id": "62",
+        "label": "Please indicate the number of school furniture requiring replacement.",
+        "type": "matrix",
+        "rows": [
+          "Learner Chairs",
+          "Learner Armchairs",
+          "Learner Tables",
+          "Teacher Chairs",
+          "Teacher Tables",
+          "Cabinets",
+          "Shelves",
+          "Others (Specify)"
+        ],
+        "columns": [
+          {
+            "label": "Quantity",
+            "type": "number"
+          }
+        ],
+        "rowHeader": "Furniture Type",
+        "other": true,
+        "extend": false
+      },
+      {
+        "id": "64",
+        "label": "What is the primary reason these furniture require replacement? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Broken",
+          "Termite-damaged",
+          "Unsafe for use",
+          "Beyond Repair",
+          "Worn-out due to prolonged use",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "71",
+        "label": "Approximately how many additional learner seats are required to accommodate all enrolled learners?",
+        "type": "number"
+      },
+      {
+        "id": "72",
+        "label": "What is the estimated cost required to replace all identified furniture requiring replacement?",
+        "type": "currency"
+      },
+      {
+        "id": "73",
+        "label": "Based on the current condition of the furniture, what is the priority level for replacement?",
+        "type": "select",
+        "options": [
+          "Immediate",
+          "Within Three (3) Months",
+          "Within the Current School Year"
+        ]
+      },
+      {
+        "id": "77",
+        "label": "Does the school have a stable electricity supply?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Intermittent",
+          "No Electricity"
+        ]
+      },
+      {
+        "id": "81",
+        "label": "Is electricity available in all instructional buildings?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "85",
+        "label": "What is the overall condition of the school's electrical wiring system?",
+        "type": "select",
+        "options": [
+          "Good Condition",
+          "Needs Minor Repair",
+          "Needs Major Repair",
+          "No Electrical Connection"
+        ]
+      },
+      {
+        "id": "90",
+        "label": "Last electrical wiring inspection (month/year)",
+        "type": "month"
+      },
+      {
+        "id": "92",
+        "label": "Who conducted the most recent electrical inspection?",
+        "type": "select",
+        "options": [
+          "Local Government Unit (LGU)",
+          "DepEd Engineer",
+          "Electric Cooperative",
+          "Licensed Electrician",
+          "Other (Specify)"
+        ]
+      },
+      {
+        "id": "98",
+        "label": "Which school buildings require electrical repair? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Classrooms",
+          "School Office",
+          "Library",
+          "Computer Laboratory",
+          "Science Laboratory",
+          "Workshop",
+          "Covered Court",
+          "Others (Specify)"
+        ]
+      },
+      {
+        "id": "107",
+        "label": "What electrical hazards have been observed? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Exposed Electrical Wires",
+          "Defective Outlets",
+          "Frequent Power Interruption",
+          "Overloaded Electrical Circuits",
+          "Damaged Electrical Panels",
+          "None",
+          "Others (Specify)"
+        ]
+      },
+      {
+        "id": "115",
+        "label": "How many classrooms are located in condemned buildings?",
+        "type": "number"
+      },
+      {
+        "id": "116",
+        "label": "How many classrooms are located in condemnable buildings?",
+        "type": "number"
+      },
+      {
+        "id": "117",
+        "label": "Are these classrooms currently being used for instruction?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "118",
+        "label": "If Yes, approximately how many learners occupy these classrooms?",
+        "type": "number"
+      },
+      {
+        "id": "119",
+        "label": "If the affected classrooms are no longer being used, where are the learners currently accommodated? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Other Permanent Classroom",
+          "Learning Continuity Space (LCS)",
+          "Temporary Learning Shelter",
+          "Shifting Class Schedule",
+          "Shared Classroom",
+          "Others (Specify)"
+        ]
+      },
+      {
+        "id": "126",
+        "label": "Which structural defects have been observed? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Cracked Walls",
+          "Damaged Roofing",
+          "Weak Structural Columns",
+          "Ceiling Damage",
+          "Broken Windows",
+          "Damaged Doors",
+          "Floor Damage",
+          "Others (Specify)"
+        ]
+      },
+      {
+        "id": "135",
+        "label": "Does the school have a reliable water supply?",
+        "type": "select",
+        "options": [
+          "Yes, Available Daily",
+          "Yes, Intermittent",
+          "No Water Supply"
+        ]
+      },
+      {
+        "id": "139",
+        "label": "What is the school's primary source of water?",
+        "type": "select",
+        "options": [
+          "Water District",
+          "Deep Well",
+          "LGU Water System",
+          "Rainwater Collection",
+          "Spring",
+          "Others (Specify)"
+        ]
+      },
+      {
+        "id": "146",
+        "label": "Is the available water sufficient for the following purposes? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Drinking",
+          "Toilets",
+          "Handwashing",
+          "Cleaning and Maintenance",
+          "School-Based Feeding Program"
+        ]
+      },
+      {
+        "id": "152",
+        "label": "Days of water interruption during the past 30 days",
+        "type": "number"
+      },
+      {
+        "id": "153",
+        "label": "Does the school meet the required learner-to-toilet ratio based on the latest DepEd standards?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No",
+          "Not Applicable"
+        ]
+      },
+      {
+        "id": "154",
+        "label": "Is soap consistently available in all functional handwashing facilities?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "158",
+        "label": "Are all toilets and handwashing facilities functional and accessible during school hours?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "162",
+        "label": "Toilets requiring repair",
+        "type": "group",
+        "fields": [
+          {
+            "id": "162_0",
+            "label": "Male",
+            "type": "number"
+          },
+          {
+            "id": "162_1",
+            "label": "Female",
+            "type": "number"
+          },
+          {
+            "id": "162_2",
+            "label": "PWD Accessible",
+            "type": "number"
+          }
+        ]
+      },
+      {
+        "id": "164",
+        "label": "Handwashing facilities requiring repair",
+        "type": "group",
+        "fields": [
+          {
+            "id": "164_0",
+            "label": "Individual Facilities",
+            "type": "number"
+          },
+          {
+            "id": "164_1",
+            "label": "Group Facilities",
+            "type": "number"
+          }
+        ]
+      },
+      {
+        "id": "166",
+        "label": "What are the common WASH-related problems observed? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Broken Faucets",
+          "No Water Supply",
+          "Damaged Drainage",
+          "Clogged Toilets",
+          "Broken Toilet Bowls",
+          "Damaged Septic System",
+          "Others (Specify)"
+        ]
+      },
+      {
+        "id": "174",
+        "label": "What is the estimated cost required to complete the identified WASH repairs?",
+        "type": "currency"
+      },
+      {
+        "id": "176",
+        "label": "Are school facilities accessible to learners with disabilities?",
+        "type": "select",
+        "options": [
+          "Fully Accessible",
+          "Partially Accessible",
+          "Not Accessible"
+        ]
+      },
+      {
+        "id": "180",
+        "label": "Which accessibility facilities are currently available? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Ramps",
+          "Handrails",
+          "Accessible Toilets",
+          "Accessible Classrooms",
+          "Accessible Pathways",
+          "Directional Signages",
+          "Others (Specify)"
+        ]
+      },
+      {
+        "id": "188",
+        "label": "Which accessibility facilities still require improvement?",
+        "type": "textarea"
+      },
+      {
+        "id": "190",
+        "label": "Please identify the three (3) most urgent infrastructure repair needs of the school.",
+        "type": "matrix",
+        "rows": [
+          "1",
+          "2",
+          "3"
+        ],
+        "columns": [
+          {
+            "label": "Infrastructure Repair Needed",
+            "type": "text"
+          },
+          {
+            "label": "Estimated Cost (₱)",
+            "type": "currency"
+          }
+        ],
+        "rowHeader": "Priority",
+        "other": false,
+        "extend": false
+      },
+      {
+        "id": "192",
+        "label": "Which repair requires the highest priority to ensure a safe and conducive learning environment?",
+        "type": "textarea"
+      },
+      {
+        "id": "194",
+        "label": "How many Learning Continuity Spaces (LCS) were targeted for completion?",
+        "type": "number"
+      },
+      {
+        "id": "196",
+        "label": "How many Learning Continuity Spaces (LCS) have been completed?",
+        "type": "number"
+      },
+      {
+        "id": "198",
+        "label": "If the target has not been completed, what prevented its completion? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Lack of Funds",
+          "Delayed Construction",
+          "Procurement Delay",
+          "Weather Conditions",
+          "Lack of Contractors",
+          "Others (Specify)"
+        ]
+      },
+      {
+        "id": "205",
+        "label": "Expected LCS completion date, if incomplete",
+        "type": "date"
+      },
+      {
+        "id": "206",
+        "label": "Are the existing Learning Continuity Spaces sufficient to accommodate displaced learners when necessary?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No",
+          "Not Applicable"
+        ]
+      },
+      {
+        "id": "207",
+        "label": "What interventions or support does the school require to improve its infrastructure and facilities? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Classroom Construction",
+          "Classroom Repair",
+          "Furniture Augmentation",
+          "Electrical System Improvement",
+          "Water Supply Improvement",
+          "Toilet Construction/Repair",
+          "Handwashing Facility Improvement",
+          "Accessibility Improvement",
+          "Learning Continuity Space Development",
+          "Engineering Assessment",
+          "Technical Assistance",
+          "Funding Support",
+          "Others (Specify)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "B",
+    "title": "B. SAFETY, SECURITY, AND DISASTER RISK REDUCTION AND MANAGEMENT (DRRM & LRPO)",
+    "short": "Safety, Security & DRRM",
+    "fields": [
+      {
+        "id": "226",
+        "label": "Which of the following school safety and security facilities are currently available and functional? (Check all that apply.)",
+        "type": "matrix",
+        "rows": [
+          "Perimeter Fence",
+          "Main School Gate",
+          "Guard House",
+          "Outdoor Security Lighting",
+          "CCTV System",
+          "Metal Detector",
+          "Visitor Logbook",
+          "Emergency Exit Signages",
+          "Warning Signages",
+          "Public Address System",
+          "Others (Specify)"
+        ],
+        "columns": [
+          {
+            "label": "Available",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          },
+          {
+            "label": "Functional",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          }
+        ],
+        "rowHeader": "School Safety Facility",
+        "other": true,
+        "extend": false
+      },
+      {
+        "id": "228",
+        "label": "Is the school identified as a priority recipient for the procurement of Closed-Circuit Television (CCTV) cameras?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No",
+          "Unknown"
+        ]
+      },
+      {
+        "id": "229",
+        "label": "Is the school identified as a priority recipient for the procurement of Metal Detectors?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No",
+          "Unknown"
+        ]
+      },
+      {
+        "id": "230",
+        "label": "Does the school have an updated School Disaster Risk Reduction and Management (DRRM) Plan?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "231",
+        "label": "Last School DRRM Plan update (month/year)",
+        "type": "month"
+      },
+      {
+        "id": "232",
+        "label": "Are the following DRRM documents available and accessible?",
+        "type": "matrix",
+        "rows": [
+          "School DRRM Plan",
+          "Hazard Maps",
+          "Evacuation Map",
+          "School Emergency Response Plan",
+          "Family Reunification Plan"
+        ],
+        "columns": [
+          {
+            "label": "Available / Updated",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          }
+        ],
+        "rowHeader": "Document",
+        "other": false,
+        "extend": false
+      },
+      {
+        "id": "234",
+        "label": "Are hazard maps and evacuation maps displayed in strategic and visible areas within the school?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "235",
+        "label": "Please indicate the availability and quantity of the following emergency supplies and safety equipment.",
+        "type": "matrix",
+        "rows": [
+          "First Aid Kits",
+          "Fire Extinguishers",
+          "Megaphones",
+          "Flashlights",
+          "Emergency Lights",
+          "Rescue Ropes",
+          "Emergency Drinking Water",
+          "Emergency Food Supplies",
+          "Stretchers",
+          "Whistles",
+          "Emergency Blankets",
+          "Others (Specify)"
+        ],
+        "columns": [
+          {
+            "label": "Available",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          },
+          {
+            "label": "Quantity",
+            "type": "number"
+          }
+        ],
+        "rowHeader": "Emergency Supply",
+        "other": true,
+        "extend": false
+      },
+      {
+        "id": "237",
+        "label": "How many EduKahon units are currently available in the school?",
+        "type": "number"
+      },
+      {
+        "id": "238",
+        "label": "Are the available emergency supplies sufficient to support the school's emergency response needs?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "239",
+        "label": "Which disaster preparedness drills were conducted during the current school year? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Earthquake Drill",
+          "Fire Drill",
+          "Flood Drill",
+          "Lockdown Drill",
+          "None"
+        ]
+      },
+      {
+        "id": "245",
+        "label": "When was the school's most recent earthquake drill conducted?",
+        "type": "date"
+      },
+      {
+        "id": "246",
+        "label": "When was the school's most recent fire drill conducted?",
+        "type": "date"
+      },
+      {
+        "id": "247",
+        "label": "When was the school's most recent flood drill conducted?",
+        "type": "date"
+      },
+      {
+        "id": "248",
+        "label": "Have school personnel received orientation or training on Disaster Risk Reduction and Management (DRRM) within the last twelve (12) months?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "249",
+        "label": "If Yes, indicate the number of personnel trained.",
+        "type": "group",
+        "fields": [
+          {
+            "id": "249_0",
+            "label": "Teaching Personnel",
+            "type": "number"
+          },
+          {
+            "id": "249_1",
+            "label": "Non-Teaching Personnel",
+            "type": "number"
+          }
+        ]
+      },
+      {
+        "id": "251",
+        "label": "Is the school exposed to any of the following hazards? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Flooding",
+          "Landslide",
+          "Earthquake",
+          "Typhoon",
+          "Storm Surge",
+          "Coastal Erosion",
+          "Fire",
+          "Volcanic Ashfall",
+          "Drought",
+          "Others (Specify)"
+        ]
+      },
+      {
+        "id": "262",
+        "label": "Which areas of the school are most vulnerable during disasters? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Classrooms",
+          "School Office",
+          "Library",
+          "Computer Laboratory",
+          "Science Laboratory",
+          "Covered Court",
+          "Playground",
+          "Canteen",
+          "Others (Specify)"
+        ]
+      },
+      {
+        "id": "272",
+        "label": "Does the school maintain updated emergency contact information for the following agencies?",
+        "type": "matrix",
+        "rows": [
+          "Barangay DRRM Office",
+          "Municipal/City DRRM Office",
+          "Bureau of Fire Protection (BFP)",
+          "Philippine National Police (PNP)",
+          "Local Health Unit/Hospital",
+          "Schools Division Office"
+        ],
+        "columns": [
+          {
+            "label": "Available / Updated",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          }
+        ],
+        "rowHeader": "Agency",
+        "other": false,
+        "extend": false
+      },
+      {
+        "id": "274",
+        "label": "Does the school have an established emergency communication system for informing learners, personnel, and parents during emergencies?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "278",
+        "label": "What are the school's priority needs to strengthen school safety and disaster preparedness? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Additional Emergency Supplies",
+          "Fire Safety Equipment",
+          "CCTV Installation",
+          "Metal Detectors",
+          "Hazard Map Updating",
+          "Emergency Signages",
+          "DRRM Training",
+          "First Aid Training",
+          "Search and Rescue Equipment",
+          "Early Warning System",
+          "Others (Specify)"
+        ]
+      },
+      {
+        "id": "290",
+        "label": "What technical assistance or support does the school require to strengthen school safety, security, and disaster preparedness? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Updating of School DRRM Plan",
+          "Conduct of Risk Assessment",
+          "Capacity Building on DRRM",
+          "Emergency Preparedness Training",
+          "Fire Safety Inspection",
+          "School Safety Assessment",
+          "Procurement Planning",
+          "Development of Emergency Response Protocols",
+          "Engineering Assessment",
+          "Resource Mobilization",
+          "Others (Specify)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C",
+    "title": "C. DIGITAL READINESS AND CONNECTIVITY",
+    "short": "Digital Readiness",
+    "fields": [
+      {
+        "id": "307",
+        "label": "Does the school have access to internet connectivity?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "308",
+        "label": "If Yes, please identify the school's primary Internet Service Provider (ISP).",
+        "type": "textarea"
+      },
+      {
+        "id": "310",
+        "label": "What type of internet connection is currently available in the school?",
+        "type": "select",
+        "options": [
+          "Fiber",
+          "DSL",
+          "Satellite",
+          "Mobile Data",
+          "Broadband Wireless",
+          "None",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "318",
+        "label": "How would you describe the reliability of the school's internet connection?",
+        "type": "select",
+        "options": [
+          "Always Available",
+          "Usually Available",
+          "Sometimes Available",
+          "Rarely Available",
+          "Not Available"
+        ]
+      },
+      {
+        "id": "324",
+        "label": "Average internet speed (Mbps), if known",
+        "type": "decimal"
+      },
+      {
+        "id": "325",
+        "label": "Which school areas currently have internet connectivity? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "School Office",
+          "Classrooms",
+          "Computer Laboratory",
+          "Library",
+          "Science Laboratory",
+          "Faculty Room",
+          "Learning Resource Center",
+          "Entire School Campus",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "335",
+        "label": "Please indicate the number and status of ICT devices available for learner use.",
+        "type": "matrix",
+        "rows": [
+          "Desktop Computers",
+          "Laptops",
+          "Tablets",
+          "Smart TVs",
+          "Interactive Flat Panels",
+          "LCD Projectors",
+          "Printers",
+          "Others (Specify)"
+        ],
+        "columns": [
+          {
+            "label": "Total",
+            "type": "number"
+          },
+          {
+            "label": "Functional",
+            "type": "number"
+          },
+          {
+            "label": "For Repair",
+            "type": "number"
+          },
+          {
+            "label": "For Augmentation",
+            "type": "number"
+          }
+        ],
+        "rowHeader": "Device",
+        "other": true,
+        "extend": false
+      },
+      {
+        "id": "337",
+        "label": "Does the school have sufficient ICT devices to support learner needs?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "338",
+        "label": "If No, briefly explain.",
+        "type": "textarea"
+      },
+      {
+        "id": "340",
+        "label": "Please indicate the number and status of ICT devices allocated for teachers' use.",
+        "type": "matrix",
+        "rows": [
+          "Desktop Computers",
+          "Laptops",
+          "Tablets",
+          "Smart TVs",
+          "LCD Projectors",
+          "Printers",
+          "Others (Specify)"
+        ],
+        "columns": [
+          {
+            "label": "Total",
+            "type": "number"
+          },
+          {
+            "label": "Functional",
+            "type": "number"
+          },
+          {
+            "label": "For Repair",
+            "type": "number"
+          },
+          {
+            "label": "For Augmentation",
+            "type": "number"
+          }
+        ],
+        "rowHeader": "Device",
+        "other": true,
+        "extend": false
+      },
+      {
+        "id": "342",
+        "label": "Does the school have sufficient ICT devices to support teachers in delivering instruction?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "343",
+        "label": "Which digital learning resources are currently available in the school? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Khan Academy",
+          "DepEd Commons",
+          "Learning Resource (LR) Portal",
+          "Offline Digital Learning Resources",
+          "E-books",
+          "Digital Lesson Presentations",
+          "Interactive Learning Software",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "352",
+        "label": "Are these digital learning resources regularly utilized by teachers and learners?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "356",
+        "label": "Does the school have the following ICT facilities?",
+        "type": "matrix",
+        "rows": [
+          "Computer Laboratory",
+          "ICT Equipment Storage Room",
+          "Server Room",
+          "Charging Station",
+          "Multimedia Room",
+          "Others (Specify)"
+        ],
+        "columns": [
+          {
+            "label": "Available",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          },
+          {
+            "label": "Functional",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          }
+        ],
+        "rowHeader": "ICT Facility",
+        "other": true,
+        "extend": false
+      },
+      {
+        "id": "358",
+        "label": "Are ICT equipment regularly maintained and serviced?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No",
+          "Partially"
+        ]
+      },
+      {
+        "id": "359",
+        "label": "Is there a designated ICT Coordinator or ICT Focal Person in the school?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "362",
+        "label": "Have teachers received ICT-related training or capacity-building activities within the last twelve (12) months?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "366",
+        "label": "If Yes, indicate the number of teachers trained.",
+        "type": "number"
+      },
+      {
+        "id": "367",
+        "label": "Which digital platforms are regularly used for teaching, learning, or school management? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Google Workspace for Education",
+          "Microsoft 365",
+          "Learning Management System (LMS)",
+          "DepEd Commons",
+          "Khan Academy",
+          "Facebook Messenger",
+          "Google Classroom",
+          "Zoom",
+          "Microsoft Teams",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "378",
+        "label": "Which ICT resources does the school urgently need? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Desktop Computers",
+          "Laptops",
+          "Tablet",
+          "Smart TVs",
+          "LCD Projectors",
+          "Internet Connectivity",
+          "Wi-Fi Network Expansion",
+          "Computer Laboratory Improvement",
+          "Digital Learning Resources",
+          "ICT Maintenance",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "390",
+        "label": "Please estimate the funding required to address the identified ICT needs.",
+        "type": "currency"
+      },
+      {
+        "id": "392",
+        "label": "What type of technical assistance does the school require to strengthen its digital readiness and connectivity? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "ICT Infrastructure Assessment",
+          "Internet Connectivity Improvement",
+          "ICT Equipment Procurement Planning",
+          "ICT Equipment Repair and Maintenance",
+          "Installation of School Network/Wi-Fi",
+          "Digital Learning Resource Utilization",
+          "ICT Integration in Teaching",
+          "Capacity Building for Teachers",
+          "Cybersecurity and Data Privacy Orientation",
+          "Technical Troubleshooting",
+          "Others (please specify)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "D",
+    "title": "D. SCHOOL-BASED FEEDING PROGRAM (SBFP)",
+    "short": "School-Based Feeding",
+    "fields": [
+      {
+        "id": "410",
+        "label": "Is the school currently implementing the School-Based Feeding Program (SBFP)?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "413",
+        "label": "If No, indicate the reason.",
+        "type": "select",
+        "options": [
+          "School not identified as an SBFP beneficiary",
+          "No eligible beneficiaries",
+          "Other (please specify)"
+        ]
+      },
+      {
+        "id": "417",
+        "label": "SBFP beneficiary counts",
+        "type": "group",
+        "fields": [
+          {
+            "id": "417_0",
+            "label": "Target Beneficiaries",
+            "type": "number"
+          },
+          {
+            "id": "417_1",
+            "label": "Actual Beneficiaries Served",
+            "type": "number"
+          }
+        ]
+      },
+      {
+        "id": "418",
+        "label": "Has the feeding program been implemented according to the approved feeding schedule?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "419",
+        "label": "If Partially or No, briefly explain.",
+        "type": "textarea"
+      },
+      {
+        "id": "421",
+        "label": "What are the school's current sources of food supplies? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Farmer Group",
+          "Farmers' Cooperative",
+          "Accredited Supplier",
+          "Local Government Unit (LGU)",
+          "School Garden",
+          "Donations from Partners",
+          "Parent Volunteers",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "430",
+        "label": "If applicable, please indicate the name(s) of the food supplier(s) or partner organization(s).",
+        "type": "textarea"
+      },
+      {
+        "id": "432",
+        "label": "Are food supplies consistently available to support uninterrupted implementation of the feeding program?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Sometimes",
+          "No"
+        ]
+      },
+      {
+        "id": "433",
+        "label": "What is the school's current food preparation arrangement?",
+        "type": "select",
+        "options": [
+          "Functional School Kitchen",
+          "Central Kitchen",
+          "Shared Kitchen with Another School",
+          "Meals Delivered by External Provider",
+          "Packed Meals",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "440",
+        "label": "Does the school have adequate food storage facilities?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "441",
+        "label": "If Partially or No, briefly describe the concern.",
+        "type": "textarea"
+      },
+      {
+        "id": "445",
+        "label": "Which of the following food preparation facilities are available and functional?",
+        "type": "matrix",
+        "rows": [
+          "Kitchen",
+          "Cooking Stove",
+          "LPG Tank",
+          "Refrigerator",
+          "Freezer",
+          "Food Storage Cabinet",
+          "Food Preparation Table",
+          "Handwashing Area",
+          "Dishwashing Area",
+          "Water Supply",
+          "Others (Specify)"
+        ],
+        "columns": [
+          {
+            "label": "Available",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          },
+          {
+            "label": "Functional",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          }
+        ],
+        "rowHeader": "Facility/Equipment",
+        "other": true,
+        "extend": false
+      },
+      {
+        "id": "447",
+        "label": "Which kitchen facilities or equipment require repair or replacement? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Kitchen",
+          "Cooking Stove",
+          "LPG Tank",
+          "Refrigerator",
+          "Freezer",
+          "Food Storage Cabinet",
+          "Food Preparation Table",
+          "Water Supply System",
+          "Handwashing Area",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "458",
+        "label": "What is the estimated cost required to repair or replace the identified facilities and equipment?",
+        "type": "currency"
+      },
+      {
+        "id": "459",
+        "label": "What challenges currently affect the implementation of the School-Based Feeding Program? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Insufficient Funding",
+          "Limited Food Storage Facilities",
+          "Lack of Kitchen Equipment",
+          "Inadequate Water Supply",
+          "Limited Cooking Space",
+          "Insufficient Food Handlers/Volunteers",
+          "Delayed Procurement of Food Supplies",
+          "Limited Food Suppliers",
+          "Delayed Delivery of Food Commodities",
+          "Lack of Cooking Utensils",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "471",
+        "label": "Which challenge has the greatest impact on the implementation of the SBFP?",
+        "type": "textarea"
+      },
+      {
+        "id": "473",
+        "label": "Does the school regularly monitor the nutritional status of SBFP beneficiaries?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "476",
+        "label": "Are height and weight measurements conducted in accordance with SBFP implementation guidelines?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "477",
+        "label": "Does the school coordinate with the School Health and Nutrition Personnel or Local Health Unit regarding the implementation of SBFP?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No",
+          "Not Applicable"
+        ]
+      },
+      {
+        "id": "481",
+        "label": "Which resources are most urgently needed to improve the implementation of the School-Based Feeding Program? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Additional Food Supplies",
+          "Kitchen Construction/Improvement",
+          "Food Storage Facilities",
+          "Kitchen Equipment",
+          "Cooking Utensils",
+          "Water Supply Improvement",
+          "Additional Funding",
+          "Additional Volunteers/Food Handlers",
+          "Nutrition Education Materials",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "492",
+        "label": "Please estimate the additional funding required to address the identified needs.",
+        "type": "currency"
+      },
+      {
+        "id": "494",
+        "label": "What technical assistance or support does the school require to strengthen the implementation of the School-Based Feeding Program? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "SBFP Planning and Implementation",
+          "Food Safety and Sanitation",
+          "Kitchen Management",
+          "Nutrition Monitoring",
+          "Procurement Planning",
+          "Resource Mobilization",
+          "Partnership Development",
+          "Financial Management",
+          "Capacity Building for SBFP Coordinators",
+          "Monitoring and Evaluation",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "506",
+        "label": "Please describe any additional concerns or recommendations related to the implementation of the School-Based Feeding Program.",
+        "type": "textarea"
+      }
+    ]
+  },
+  {
+    "id": "E",
+    "title": "E. SENIOR HIGH SCHOOL / TECHNICAL-VOCATIONAL-LIVELIHOOD (SHS/TVL) READINESS",
+    "short": "SHS / TVL Readiness",
+    "fields": [
+      {
+        "id": "514",
+        "label": "Does the school offer Senior High School (SHS)?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "515",
+        "label": "Which SHS tracks are currently offered by the school? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Academic Track",
+          "Technical-Vocational-Livelihood (TVL) Track",
+          "Arts and Design Track",
+          "Sports Track"
+        ]
+      },
+      {
+        "id": "520",
+        "label": "Which TVL strands are currently offered? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Agri-Fishery Arts (AFA)",
+          "Home Economics (HE)",
+          "Information and Communications Technology (ICT)",
+          "Industrial Arts (IA)",
+          "Other TVL Program(s)"
+        ]
+      },
+      {
+        "id": "526",
+        "label": "SHS enrolment by grade",
+        "type": "group",
+        "fields": [
+          {
+            "id": "526_0",
+            "label": "Grade 11",
+            "type": "number"
+          },
+          {
+            "id": "526_1",
+            "label": "Grade 12",
+            "type": "number"
+          },
+          {
+            "id": "526_2",
+            "label": "Total SHS Enrolment",
+            "type": "number"
+          }
+        ]
+      },
+      {
+        "id": "528",
+        "label": "What is the current enrolment in the TVL Track?",
+        "type": "number"
+      },
+      {
+        "id": "529",
+        "label": "Please indicate the availability and functionality of the following SHS/TVL facilities and resources.",
+        "type": "matrix",
+        "rows": [
+          "Workshops",
+          "Laboratory Rooms",
+          "Training Tools",
+          "Equipment",
+          "Consumable Materials",
+          "Safety Equipment/PPE",
+          "ICT Equipment"
+        ],
+        "columns": [
+          {
+            "label": "Status",
+            "type": "select",
+            "options": [
+              "Complete",
+              "Partially Available",
+              "Not Available",
+              "Not Applicable"
+            ]
+          }
+        ],
+        "rowHeader": "Facility/Resource",
+        "other": false,
+        "extend": false
+      },
+      {
+        "id": "531",
+        "label": "Which facilities or equipment require augmentation, repair, or replacement? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Workshops",
+          "Laboratory Rooms",
+          "Training Tools",
+          "Equipment",
+          "Consumable Materials",
+          "ICT Equipment",
+          "Safety Equipment/PPE",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "541",
+        "label": "What is the estimated funding required to address the identified facility and equipment needs?",
+        "type": "currency"
+      },
+      {
+        "id": "542",
+        "label": "Does the school have sufficient qualified teachers to deliver the SHS/TVL curriculum?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "543",
+        "label": "How many teachers are currently assigned to the SHS/TVL program?",
+        "type": "group",
+        "fields": [
+          {
+            "id": "543_0",
+            "label": "TVL Teachers",
+            "type": "number"
+          },
+          {
+            "id": "543_1",
+            "label": "Academic Teachers",
+            "type": "number"
+          }
+        ]
+      },
+      {
+        "id": "545",
+        "label": "Are all TVL teachers aligned with the specialization they are handling?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "549",
+        "label": "TVL teachers with relevant TESDA National Certificates",
+        "type": "group",
+        "fields": [
+          {
+            "id": "549_0",
+            "label": "NC I Holders",
+            "type": "number"
+          },
+          {
+            "id": "549_1",
+            "label": "NC II Holders",
+            "type": "number"
+          },
+          {
+            "id": "549_2",
+            "label": "NC III and Higher",
+            "type": "number"
+          },
+          {
+            "id": "549_3",
+            "label": "Not Applicable",
+            "type": "number"
+          }
+        ]
+      },
+      {
+        "id": "551",
+        "label": "How many Grade 12 learners require work immersion during the current school year?",
+        "type": "number"
+      },
+      {
+        "id": "552",
+        "label": "How many learners have already been placed in partner industries for work immersion?",
+        "type": "number"
+      },
+      {
+        "id": "553",
+        "label": "How many learners have not yet secured work immersion placement?",
+        "type": "number"
+      },
+      {
+        "id": "554",
+        "label": "What are the primary reasons why learners have not yet secured work immersion placement? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Lack of Industry Partners",
+          "Limited Industries within the Locality",
+          "Distance to Partner Industries",
+          "Transportation Constraints",
+          "Safety and Security Concerns",
+          "Scheduling Conflicts",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "562",
+        "label": "Has the school established active partnerships with industries or institutions for work immersion and employment opportunities?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "563",
+        "label": "If Yes, please provide the following information.",
+        "type": "matrix",
+        "rows": [
+          "1",
+          "2",
+          "3"
+        ],
+        "columns": [
+          {
+            "label": "Name of Industry Partner",
+            "type": "text"
+          },
+          {
+            "label": "Type of Industry",
+            "type": "text"
+          },
+          {
+            "label": "Active MOA/MOU",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          },
+          {
+            "label": "Number of Learners Accommodated",
+            "type": "number"
+          }
+        ],
+        "rowHeader": "Partner",
+        "other": false,
+        "extend": true
+      },
+      {
+        "id": "578",
+        "label": "Does the school require additional industry partners?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "579",
+        "label": "What challenges currently affect the implementation of the SHS/TVL Program? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Insufficient Workshops",
+          "Lack of Training Tools",
+          "Inadequate Equipment",
+          "Insufficient Consumable Materials",
+          "Lack of Qualified Teachers",
+          "Limited Industry Partners",
+          "Inadequate ICT Facilities",
+          "Insufficient MOOE",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "589",
+        "label": "Which challenge has the greatest impact on program implementation?",
+        "type": "textarea"
+      },
+      {
+        "id": "591",
+        "label": "Which of the following resources are urgently needed to strengthen the SHS/TVL Program? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Additional Workshops",
+          "Additional Laboratory Rooms",
+          "Training Tools",
+          "Equipment",
+          "ICT Equipment",
+          "Safety Equipment/PPE",
+          "Consumable Materials",
+          "Additional Teachers",
+          "Industry Partners",
+          "Learning Resources",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "603",
+        "label": "Please estimate the total funding required to address the identified SHS/TVL needs.",
+        "type": "currency"
+      },
+      {
+        "id": "604",
+        "label": "What technical assistance or support does the school require to strengthen the implementation of the SHS/TVL Program? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "TVL Curriculum Implementation",
+          "Workshop and Laboratory Development",
+          "Equipment Procurement Planning",
+          "Industry Partnership Development",
+          "Work Immersion Coordination",
+          "Teacher Capacity Building",
+          "TESDA Certification Support",
+          "Resource Mobilization",
+          "Program Monitoring and Evaluation",
+          "Proposal Development",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "616",
+        "label": "Please provide other concerns or recommendations related to the SHS/TVL Program.",
+        "type": "textarea"
+      }
+    ]
+  },
+  {
+    "id": "F",
+    "title": "F. PARTNERSHIP AND STAKEHOLDER ENGAGEMENT",
+    "short": "Stakeholder Partnerships",
+    "fields": [
+      {
+        "id": "623",
+        "label": "Has the school established active partnerships with the following stakeholders?",
+        "type": "matrix",
+        "rows": [
+          "Local Government Unit (LGU)",
+          "Barangay Local Government Unit",
+          "Parents-Teachers Association (PTA)",
+          "School Governing Council (SGC)",
+          "Alumni Association",
+          "Private Companies",
+          "Non-Government Organizations (NGOs)",
+          "People's Organizations",
+          "Faith-Based Organizations",
+          "State Universities and Colleges (SUCs)",
+          "Other Government Agencies",
+          "Others (Specify)"
+        ],
+        "columns": [
+          {
+            "label": "Active partnership",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          },
+          {
+            "label": "Nature of Partnership",
+            "type": "text"
+          },
+          {
+            "label": "Active MOA/MOU",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No"
+            ]
+          }
+        ],
+        "rowHeader": "Stakeholder",
+        "other": true,
+        "extend": false
+      },
+      {
+        "id": "625",
+        "label": "What types of assistance have been provided or committed by stakeholders during the current school year? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Financial Assistance",
+          "Classroom Construction/Repair",
+          "School Furniture",
+          "ICT Equipment",
+          "Learning Resources",
+          "Laboratory Equipment",
+          "TVL Equipment",
+          "School-Based Feeding Support",
+          "Disaster Preparedness Supplies",
+          "WASH Facilities",
+          "Volunteer Services",
+          "Tree Planting/Landscaping",
+          "Reading Program Support",
+          "Numeracy Program Support",
+          "Teacher Capacity Building",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "643",
+        "label": "Please estimate the total value of stakeholder contributions received by the school during the current school year.",
+        "type": "currency"
+      },
+      {
+        "id": "644",
+        "label": "What is the current status of the committed assistance?",
+        "type": "select",
+        "options": [
+          "Fully Delivered",
+          "Partially Delivered",
+          "Committed but Not Yet Delivered",
+          "Ongoing Implementation",
+          "No Commitments Received"
+        ]
+      },
+      {
+        "id": "650",
+        "label": "If stakeholder commitments have not yet been delivered, what are the reasons?",
+        "type": "multi",
+        "options": [
+          "Procurement Delay",
+          "Funding Constraints",
+          "Schedule of Implementation",
+          "Pending Approval",
+          "Other (please specify)"
+        ]
+      },
+      {
+        "id": "656",
+        "label": "Expected delivery completion date for committed assistance",
+        "type": "date"
+      },
+      {
+        "id": "657",
+        "label": "Did the school conduct Brigada Eskwela during the current school year?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "660",
+        "label": "Approximately how many volunteers participated in Brigada Eskwela?",
+        "type": "number"
+      },
+      {
+        "id": "661",
+        "label": "Which stakeholder groups participated in Brigada Eskwela? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Parents",
+          "Alumni",
+          "Barangay Officials",
+          "LGU",
+          "NGOs",
+          "Private Companies",
+          "Teachers",
+          "Learners",
+          "Community Volunteers",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "672",
+        "label": "Which additional partners does the school still need to strengthen school programs? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Local Government Unit (LGU)",
+          "Barangay",
+          "Private Companies",
+          "Alumni Association",
+          "Parents-Teachers Association (PTA)",
+          "NGOs",
+          "People's Organizations",
+          "Higher Education Institutions",
+          "TESDA",
+          "Other Government Agencies",
+          "Faith-Based Organizations",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "686",
+        "label": "Which school programs require additional stakeholder support? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Infrastructure Development",
+          "School-Based Feeding Program",
+          "ICT and Digital Readiness",
+          "Reading Program",
+          "Numeracy Program",
+          "Learning Resources",
+          "School Safety and DRRM",
+          "TVL Program",
+          "Sports Development",
+          "Gulayan sa Paaralan",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "698",
+        "label": "What strategies does the school currently use to mobilize resources from stakeholders? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Brigada Eskwela",
+          "Adopt-a-School Program",
+          "Partnership Meetings",
+          "Fundraising Activities",
+          "Proposal Submission",
+          "Corporate Social Responsibility (CSR) Engagement",
+          "Community Volunteerism",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "707",
+        "label": "Does the school have an annual partnership or resource mobilization plan?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "710",
+        "label": "What are the school's top three (3) priority partnership needs?",
+        "type": "matrix",
+        "rows": [
+          "1",
+          "2",
+          "3"
+        ],
+        "columns": [
+          {
+            "label": "Partnership Need",
+            "type": "text"
+          },
+          {
+            "label": "Expected Partner",
+            "type": "text"
+          }
+        ],
+        "rowHeader": "Priority",
+        "other": false,
+        "extend": false
+      },
+      {
+        "id": "712",
+        "label": "Please estimate the funding or resource requirements to address the identified partnership needs.",
+        "type": "currency"
+      },
+      {
+        "id": "713",
+        "label": "What technical assistance does the school require to strengthen stakeholder engagement and resource mobilization? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Partnership Development",
+          "Resource Mobilization Planning",
+          "Proposal Writing",
+          "Adopt-a-School Program Implementation",
+          "Brigada Eskwela Planning",
+          "Stakeholder Engagement Strategies",
+          "Corporate Social Responsibility (CSR) Engagement",
+          "Monitoring and Documentation of Partnerships",
+          "Networking with Government Agencies",
+          "Networking with Private Organizations",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "725",
+        "label": "Please provide any additional concerns or recommendations related to stakeholder partnerships and resource mobilization.",
+        "type": "textarea"
+      }
+    ]
+  },
+  {
+    "id": "G",
+    "title": "G. LEARNING READINESS",
+    "short": "Learning Readiness",
+    "fields": [
+      {
+        "id": "733",
+        "label": "Please indicate the availability of the following learning and intervention resources in your school.",
+        "type": "matrix",
+        "rows": [
+          "Reading Intervention Materials",
+          "Numeracy Intervention Materials",
+          "Learning Activity Sheets (LAS)",
+          "Teacher's Guides",
+          "Manipulative Learning Materials",
+          "Storybooks/Big Books",
+          "Digital Learning Resources",
+          "Assessment Materials",
+          "Supplementary Learning Materials",
+          "Learning Resource Center/Library Materials"
+        ],
+        "columns": [
+          {
+            "label": "Status",
+            "type": "select",
+            "options": [
+              "Sufficient",
+              "Limited",
+              "Not Available",
+              "Not Applicable"
+            ]
+          }
+        ],
+        "rowHeader": "Learning Resources",
+        "other": false,
+        "extend": false
+      },
+      {
+        "id": "735",
+        "label": "Are the available learning resources sufficient to meet the instructional needs of all learners?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "736",
+        "label": "If Partially or No, briefly explain.",
+        "type": "textarea"
+      },
+      {
+        "id": "738",
+        "label": "Which assessment and intervention programs are currently implemented in the school? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Comprehensive Rapid Literacy Assessment (CRLA)",
+          "Phil-IRI",
+          "Numeracy Assessment",
+          "ARAL Program",
+          "National Learning Camp (NLC)",
+          "Reading Camp",
+          "School-Based Remediation Classes",
+          "Peer Tutoring",
+          "Learning Recovery Program",
+          "Other intervention program(s)"
+        ]
+      },
+      {
+        "id": "749",
+        "label": "Based on the most recent assessment results, please indicate the number of learners requiring intervention.",
+        "type": "matrix",
+        "rows": [
+          "Reading",
+          "Numeracy"
+        ],
+        "columns": [
+          {
+            "label": "Low Emerging/ Not Proficient",
+            "type": "number"
+          },
+          {
+            "label": "High Emerging/ Low Proficient",
+            "type": "number"
+          },
+          {
+            "label": "Developing/ Nearly Proficient",
+            "type": "number"
+          },
+          {
+            "label": "Transitioning /Proficient",
+            "type": "number"
+          },
+          {
+            "label": "At Grade Level/ Highly Proficient",
+            "type": "number"
+          }
+        ],
+        "rowHeader": "",
+        "other": false,
+        "extend": false
+      },
+      {
+        "id": "751",
+        "label": "Are teachers assigned to intervention programs adequately prepared to implement learning recovery activities?",
+        "type": "select",
+        "options": [
+          "Yes, all teachers have received appropriate training.",
+          "Some teachers have received training.",
+          "No formal training has been conducted."
+        ]
+      },
+      {
+        "id": "755",
+        "label": "Teachers assigned to intervention programs",
+        "type": "group",
+        "fields": [
+          {
+            "id": "755_0",
+            "label": "Reading Intervention",
+            "type": "number"
+          },
+          {
+            "id": "755_1",
+            "label": "Numeracy Intervention",
+            "type": "number"
+          },
+          {
+            "id": "755_2",
+            "label": "Both Reading and Numeracy",
+            "type": "number"
+          }
+        ]
+      },
+      {
+        "id": "758",
+        "label": "Have teachers received professional development activities related to literacy, numeracy, or learning recovery within the last twelve (12) months?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "759",
+        "label": "If Yes, indicate the number of teachers trained.",
+        "type": "number"
+      },
+      {
+        "id": "760",
+        "label": "Has the school established a regular schedule for learning intervention or remediation activities?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "761",
+        "label": "If Yes, how frequently are intervention sessions conducted?",
+        "type": "select",
+        "options": [
+          "Daily",
+          "Three (3) Times per Week",
+          "Twice per Week",
+          "Once per Week",
+          "Monthly",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "768",
+        "label": "Which learners are prioritized for intervention? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Low Emerging Learners",
+          "High Emerging Learners",
+          "Developing Learners",
+          "Not Proficient Learners",
+          "Low Proficient Learners",
+          "Learners at Risk of Dropping Out",
+          "Learners with Disabilities",
+          "Other learner groups"
+        ]
+      },
+      {
+        "id": "777",
+        "label": "Please indicate the estimated quantity of learning resources needed to adequately support instruction and intervention.",
+        "type": "matrix",
+        "rows": [
+          "Reading Materials",
+          "Numeracy Materials",
+          "Storybooks/Big Books",
+          "Teacher's Guides",
+          "Learning Activity Sheets (LAS)",
+          "Manipulative Learning Materials",
+          "ICT Equipment",
+          "Assessment Materials",
+          "Supplementary Learning Materials",
+          "Others (Specify)"
+        ],
+        "columns": [
+          {
+            "label": "Quantity Needed",
+            "type": "number"
+          }
+        ],
+        "rowHeader": "Learning Resource",
+        "other": true,
+        "extend": false
+      },
+      {
+        "id": "779",
+        "label": "Please estimate the funding required to procure the identified learning resources.",
+        "type": "currency"
+      },
+      {
+        "id": "780",
+        "label": "Does the school provide adequate learning spaces for intervention and remediation activities?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "781",
+        "label": "Are intervention sessions regularly monitored and documented?",
+        "type": "select",
+        "options": [
+          "Yes",
+          "Partially",
+          "No"
+        ]
+      },
+      {
+        "id": "785",
+        "label": "Which factors currently hinder the effective implementation of learning interventions? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Lack of Learning Materials",
+          "Insufficient Teacher Training",
+          "Limited Time for Intervention",
+          "Large Class Size",
+          "Learner Absenteeism",
+          "Insufficient Funding",
+          "Lack of ICT Resources",
+          "Limited Parent Support",
+          "Limited Learning Space",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "796",
+        "label": "From which office does the school require technical assistance to strengthen learning readiness? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "School",
+          "District",
+          "Schools Division Office",
+          "Regional Office",
+          "Central Office",
+          "External Partner/Organization"
+        ]
+      },
+      {
+        "id": "803",
+        "label": "What type of technical assistance does the school require? (Check all that apply.)",
+        "type": "multi",
+        "options": [
+          "Literacy Intervention Planning",
+          "Numeracy Intervention Planning",
+          "Learning Recovery Program Implementation",
+          "CRLA Administration and Utilization",
+          "Phil-IRI Administration and Utilization",
+          "Assessment and Data Analysis",
+          "Development of Learning Resources",
+          "Teacher Coaching and Mentoring",
+          "Classroom Observation and Feedback",
+          "Differentiated Instruction",
+          "ICT Integration in Teaching",
+          "Capacity Building for Teachers",
+          "Monitoring and Evaluation of Intervention Programs",
+          "Others (please specify)"
+        ]
+      },
+      {
+        "id": "819",
+        "label": "Please describe the specific technical assistance needed by the school.",
+        "type": "textarea"
+      },
+      {
+        "id": "821",
+        "label": "What are the three (3) most pressing learning readiness concerns that need to be addressed?",
+        "type": "matrix",
+        "rows": [
+          "1",
+          "2",
+          "3"
+        ],
+        "columns": [
+          {
+            "label": "Learning Readiness Concern",
+            "type": "text"
+          },
+          {
+            "label": "Suggested Intervention",
+            "type": "text"
+          }
+        ],
+        "rowHeader": "Priority",
+        "other": false,
+        "extend": false
+      },
+      {
+        "id": "823",
+        "label": "Please provide any additional concerns or recommendations related to learning readiness.",
+        "type": "textarea"
+      }
+    ]
+  },
+  {
+    "id": "H",
+    "title": "H. CERTIFICATION",
+    "short": "Certification",
+    "fields": [
+      {
+        "id": "prepared_name",
+        "label": "Prepared by — Name",
+        "type": "text"
+      },
+      {
+        "id": "prepared_position",
+        "label": "Position",
+        "type": "text"
+      },
+      {
+        "id": "prepared_office",
+        "label": "Office / Designation",
+        "type": "text"
+      },
+      {
+        "id": "prepared_signature",
+        "label": "Signature / signed document reference",
+        "type": "text"
+      },
+      {
+        "id": "prepared_date",
+        "label": "Date",
+        "type": "date"
+      },
+      {
+        "id": "certified_name",
+        "label": "Certified by — School Head",
+        "type": "text"
+      },
+      {
+        "id": "certified_signature",
+        "label": "Signature / signed document reference",
+        "type": "text"
+      },
+      {
+        "id": "certified_date",
+        "label": "Date",
+        "type": "date"
+      },
+      {
+        "id": "received_name",
+        "label": "Received by — Name",
+        "type": "text"
+      },
+      {
+        "id": "received_position",
+        "label": "Position",
+        "type": "text"
+      },
+      {
+        "id": "received_office",
+        "label": "Office / Designation",
+        "type": "text"
+      },
+      {
+        "id": "received_signature",
+        "label": "Signature / signed document reference",
+        "type": "text"
+      },
+      {
+        "id": "received_date",
+        "label": "Date",
+        "type": "date"
+      }
+    ]
+  },
+  {
+    "id": "I",
+    "title": "I. ENUMERATOR / VALIDATOR NOTES",
+    "short": "Validator Notes",
+    "fields": [
+      {
+        "id": "validation_date",
+        "label": "Date of Validation",
+        "type": "date"
+      },
+      {
+        "id": "validator",
+        "label": "Name of Validator / Enumerator",
+        "type": "text"
+      },
+      {
+        "id": "validator_office",
+        "label": "Office",
+        "type": "text"
+      },
+      {
+        "id": "validator_position",
+        "label": "Position",
+        "type": "text"
+      },
+      {
+        "id": "validation_method",
+        "label": "Validation Method",
+        "type": "multi",
+        "options": [
+          "Ocular Inspection",
+          "Interview",
+          "Document Review",
+          "Inventory Verification",
+          "Photo Documentation",
+          "Physical Counting",
+          "Others (Specify)"
+        ]
+      },
+      {
+        "id": "findings",
+        "label": "Significant Findings During Validation",
+        "type": "textarea"
+      },
+      {
+        "id": "discrepancy",
+        "label": "Discrepancies Observed",
+        "type": "select",
+        "options": [
+          "None",
+          "Minor",
+          "Major"
+        ]
+      },
+      {
+        "id": "discrepancy_desc",
+        "label": "Describe minor or major discrepancies",
+        "type": "textarea"
+      },
+      {
+        "id": "actions",
+        "label": "Immediate Actions Recommended",
+        "type": "textarea"
+      },
+      {
+        "id": "priority",
+        "label": "Priority Level",
+        "type": "select",
+        "options": [
+          "Critical",
+          "High",
+          "Medium",
+          "Low"
+        ]
+      },
+      {
+        "id": "followup",
+        "label": "Follow-up Technical Assistance Recommended",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "id": "followup_ta",
+        "label": "Specify Recommended Technical Assistance",
+        "type": "textarea"
+      },
+      {
+        "id": "validator_comments",
+        "label": "Additional Comments",
+        "type": "textarea"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: project-handa-pilot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python cloud_start.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: HANDA_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: HANDA_ADMIN_EMAIL
+        sync: false
+      - key: HANDA_ADMIN_PASSWORD
+        sync: false
